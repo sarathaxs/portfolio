@@ -1,0 +1,246 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Inter", sans-serif;
+}
+#container{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 80px;
+}
+.logo{
+    width: 200px;
+}
+.list-items{
+    list-style: none;
+    display: inline;
+    margin: 0px 30px;
+  
+}
+.links{
+    text-decoration: none;
+    font-weight: 700;
+    color: black;
+}
+.links:hover{
+    text-decoration: underline;
+    color: red;
+}
+.home-content{
+    margin: 15% 0px 0px 15%;
+}
+#fname{
+    font-family: "Handlee", cursive;
+    font-size: 50px;
+    margin-top: 10px;
+}
+#lname{
+    font-family: "Handlee", cursive;
+    color: green
+}
+#userdetails{
+    line-height: 1.5;
+}
+#BROCHURE{
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    padding: 10px;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 30px;
+   
+}
+.homeimg{
+    width: 10%;
+    height: 70%;
+    position: absolute;
+    right: 500px;
+    bottom: 0px;
+
+}
+.group1{
+    position: absolute;
+    height: 100%;
+    bottom: 0%;
+    left: 50%;
+    transform: translateX(-50);
+    transition: bottom 1s, left 2s;
+
+}
+.homeimg:hover #shape{
+    bottom: 45px;
+}
+.homeimg:hover #girl{
+    left: 20px;
+}
+#about{
+    margin: 300px 0px 0px 8px;
+}
+.sectionhead{
+    text-align: center;
+}
+#mainhead{
+    font-size: 30px;
+    color: black;
+}
+#subhead{
+    font-size: 20px;
+    color: black;
+}
+.aboutbody{
+    margin-top: 5px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    align-items: center;
+}
+.camera1{
+    width: 70%;
+   
+}
+.information{
+    margin-top: 1.3rem;
+
+}
+.infobox{
+    margin-bottom: 10px;
+}
+.infobox>span{
+    margin-left: 1rem;
+}
+
+#skill{
+    margin: 9% 0px 0px 0% ;
+    text-align: center;
+}
+.bars{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    padding: 1rem 0px;
+}
+.skillcontent{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    align-items: center;
+    gap: 2rem;
+    margin-top: 20px;
+    margin-left: 30px;
+
+}
+.barhead, .barpercent{
+    font-weight: 500;
+    font-size: 1.3rem;
+
+}
+.baseBar{
+    width: 100%;
+    height: .5rem;
+    background-color: black;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 0px;
+  
+
+}
+.portbar{
+    background-color: green;
+    width: 86%;
+}
+.landbar{
+    background-color: green;
+    width: 93%;
+}
+.editbar{
+    background-color: green;
+    width: 90%;
+}
+.wildbar{
+    background-color: green;
+    width: 93%;
+}
+.camera1{
+    width: 100%;
+}
+.iconcollection{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5px;
+}
+.icon{
+    /* border: solid; */
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.brands{
+    color: black;
+    font-size: 2rem;
+}
+.icon:hover{
+    background-image: linear-gradient(to bottom right,red , orange , yellow);
+
+}
+.icon:hover .brands{
+    color: white;
+    /* animation */
+    animation: rotate 4s;
+}
+@keyframes rotate{
+    0%{
+        transform: rotate(30deg);
+    }
+    20%{
+        transform: rotate(-30deg);
+    }
+    40%{
+        transform: rotate(30deg);
+    }
+    60%{
+        transform: rotate(-30deg);
+    }
+    80%{
+        transform: rotate(-30deg);
+    }
+}
+footer{
+    margin-top: 8%;
+
+}
+#copyright{
+    text-align: center;
+    font-weight: 600;
+}
+.uparrow{
+    float: right;
+    margin: -40px 20px 20px 0px;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar{
+    width: 10px;
+    border-radius: 10px;
+
+}
+::-webkit-scrollbar-track{
+    background-color: blanchedalmond;
+
+}
+::-webkit-scrollbar-thumb{
+    background-color: green;
+    border-radius: 10px;
+}
